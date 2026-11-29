@@ -1,12 +1,14 @@
-name: Bascule EDT lundi
+name: Bascule EDT semaine
 
 on:
   schedule:
-    # 08h15 Paris (hiver) = 07h15 UTC le lundi
+    # Vendredi 18h00 Paris (hiver) = 17h00 UTC le vendredi
+    - cron: "0 17 * * 5"
+    # Lundi 08h15 Paris (hiver) = 07h15 UTC le lundi
     - cron: "15 7 * * 1"
-    # 09h10 Paris (hiver) = 08h10 UTC le lundi
+    # Lundi 09h10 Paris (hiver) = 08h10 UTC le lundi
     - cron: "10 8 * * 1"
-    # 09h15 Paris (hiver) = 08h15 UTC le lundi
+    # Lundi 09h15 Paris (hiver) = 08h15 UTC le lundi
     - cron: "15 8 * * 1"
   workflow_dispatch:
 
@@ -20,16 +22,26 @@ jobs:
       - name: Recuperer le depot
         uses: actions/checkout@v4
 
-      - name: Choisir le fichier selon l heure UTC
+      - name: Choisir le fichier selon le jour et l heure UTC
         run: |
+          JOUR_UTC=$(date -u +%u)
           HEURE_UTC=$(date -u +%H%M)
-          if [ "$HEURE_UTC" -ge "0710" ] && [ "$HEURE_UTC" -lt "0805" ]; then
+
+          # Vendredi a partir de 16h55 UTC (17h55 Paris), tout le samedi (6), tout le dimanche (7),
+          # ou lundi avant 07h10 UTC (08h10 Paris) -> vendredi-18.svg
+          if { [ "$JOUR_UTC" -eq "5" ] && [ "$HEURE_UTC" -ge "1655" ]; } || \
+             [ "$JOUR_UTC" -eq "6" ] || \
+             [ "$JOUR_UTC" -eq "7" ] || \
+             { [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -lt "0710" ]; }; then
+            SOURCE="vendredi-18.svg"
+          elif [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -ge "0710" ] && [ "$HEURE_UTC" -lt "0805" ]; then
             SOURCE="lundi-8-15.svg"
-          elif [ "$HEURE_UTC" -ge "0805" ] && [ "$HEURE_UTC" -lt "0814" ]; then
+          elif [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -ge "0805" ] && [ "$HEURE_UTC" -lt "0814" ]; then
             SOURCE="lundi-9-10.svg"
           else
             SOURCE="lundi-9-15.svg"
           fi
+
           echo "Copie de $SOURCE vers visuel.svg"
           cp "$SOURCE" visuel.svg
 
