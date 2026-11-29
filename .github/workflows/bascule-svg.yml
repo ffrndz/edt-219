@@ -2,13 +2,9 @@ name: Bascule EDT semaine
 
 on:
   schedule:
-    # Vendredi 18h00 Paris (hiver) = 17h00 UTC le vendredi
     - cron: "0 17 * * 5"
-    # Lundi 08h15 Paris (hiver) = 07h15 UTC le lundi
     - cron: "15 7 * * 1"
-    # Lundi 09h10 Paris (hiver) = 08h10 UTC le lundi
     - cron: "10 8 * * 1"
-    # Lundi 09h15 Paris (hiver) = 08h15 UTC le lundi
     - cron: "15 8 * * 1"
   workflow_dispatch:
 
@@ -44,10 +40,10 @@ jobs:
           cp "$SOURCE" visuel.svg
 
       - name: Publier la mise a jour
-    run: |
-      git config user.name "github-actions[bot]"
-      git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      git add visuel.svg
-      git pull --rebase origin main
-      git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
-      git push origin main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add visuel.svg
+          git pull --rebase origin main
+          git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
+          git push origin main
