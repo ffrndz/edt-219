@@ -8,15 +8,15 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="lundi-8.svg"
+   sodipodi:docname="base.svg"
    inkscape:export-filename="logo 219.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
+   xml:space="preserve"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
      id="namedview1"
      pagecolor="#ffffff"
      bordercolor="#000000"
@@ -26,29 +26,25 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="0.25"
-     inkscape:cx="660"
-     inkscape:cy="568"
+     inkscape:zoom="0.35355339"
+     inkscape:cx="-302.6417"
+     inkscape:cy="288.49957"
      inkscape:window-width="1280"
      inkscape:window-height="948"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1">
-    <inkscape:page
+     inkscape:current-layer="layer1"><inkscape:page
        x="0"
        y="0"
        width="936"
        height="340"
-       id="page1"
+       id="page2"
        margin="0"
-       bleed="0" />
-  </sodipodi:namedview>
-  <defs
-     id="defs1">
-    <inkscape:path-effect
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1"><inkscape:path-effect
        effect="fillet_chamfer"
-       id="path-effect10"
+       id="path-effect10-4"
        is_visible="true"
        lpeversion="1"
        nodesatellites_param="F,0,0,1,0,48,0,1 @ F,0,0,1,0,63.6,0,1 @ F,0,0,1,0,62,0,1 @ F,0,0,1,0,57.6,0,1 | F,0,0,1,0,41.6,0,1 @ F,0,0,1,0,41.8,0,1 @ F,0,0,1,0,39.6,0,1 @ F,0,0,1,0,37.8,0,1"
@@ -62,55 +58,48 @@
        apply_no_radius="true"
        apply_with_radius="true"
        only_selected="false"
-       hide_knots="false" />
-  </defs>
-  <g
+       hide_knots="false" /></defs><g
      inkscape:label="Calque 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(290.00007,-1144)">
-    <rect
-       style="fill:#f7e7de;fill-opacity:1;stroke-width:20.6048;stroke-linejoin:round"
-       id="rect6"
+     transform="translate(297.2285,-1529.2548)"><rect
+       style="fill:#fff4cc;fill-opacity:1;stroke-width:20.6048;stroke-linejoin:round"
+       id="rect6-4"
        width="864.47058"
        height="261.61523"
-       x="-262.47058"
-       y="1194"
-       inkscape:export-filename="text1.svg"
+       x="-269.69907"
+       y="1579.2549"
+       inkscape:export-filename="lundi-8-15.svg"
        inkscape:export-xdpi="96"
-       inkscape:export-ydpi="96" />
-    <path
-       id="rect9"
+       inkscape:export-ydpi="96" /><path
+       id="rect9-4"
        style="fill:#f2712c;fill-opacity:1;stroke:none;stroke-width:10.942;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m -290,1192 v 228.4 a 63.6,63.6 45 0 0 63.6,63.6 l 810.4,0 a 62,62 135 0 0 62,-62 l 0,-220.4 A 57.6,57.6 45 0 0 588.4,1144 H -242 a 48,48 135 0 0 -48,48 z m 79.6,52 h 752.6 a 41.8,41.8 45 0 1 41.8,41.8 v 116.6 a 39.6,39.6 135 0 1 -39.6,39.6 h -758.6 a 37.8,37.8 45 0 1 -37.8,-37.8 l 0,-118.6 a 41.6,41.6 135 0 1 41.6,-41.6 z"
-       inkscape:path-effect="#path-effect10"
-       inkscape:original-d="m -290,1144 v 340 h 936 v -340 z m 38,100 h 836 v 198 h -836 z" />
-    <text
+       inkscape:path-effect="#path-effect10-4"
+       inkscape:original-d="m -290,1144 v 340 h 936 v -340 z m 38,100 h 836 v 198 h -836 z"
+       transform="translate(-7.2284971,385.25483)" /><text
        xml:space="preserve"
        style="font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';writing-mode:lr-tb;direction:ltr;fill:#f7e7de;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round"
-       x="-235.58788"
-       y="1216.9198"
-       id="text1"
+       x="-242.81638"
+       y="1602.1746"
+       id="text1-7"
        inkscape:export-filename="text1.png"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96"><tspan
          sodipodi:role="line"
-         id="tspan1"
-         x="-235.58788"
-         y="1216.9198">Cours actuel</tspan></text>
-    <rect
+         id="tspan1-6"
+         x="-242.81638"
+         y="1602.1746">Cours actuel</tspan></text><rect
        style="fill:#fe6f73;fill-opacity:1;stroke-width:6.68961;stroke-linejoin:round"
        id="rect2"
        width="23.941135"
        height="141.42136"
-       x="-224.85995"
-       y="1272.2893"
+       x="-232.08846"
+       y="1657.5442"
        ry="10.60664"
-       rx="11.970568" />
-    <g
+       rx="11.970568" /><g
        id="g11"
-       transform="translate(0,-1.4444366)">
-      <text
+       transform="translate(-7.2284971,383.81043)"><text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:58.8007px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:23.1387;stroke-linejoin:round"
          x="-195.20502"
@@ -121,61 +110,57 @@
            id="tspan2"
            x="-195.20502"
            y="1265.162"
-           style="stroke-width:23.1387">Euro-Anglais</tspan></text>
-      <text
+           style="stroke-width:23.1387">Euro-Anglais</tspan></text><text
          xml:space="preserve"
-         style="font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round"
          x="-185.36247"
          y="1398.2965"
          id="text4"><tspan
            sodipodi:role="line"
-           id="tspan3">C216</tspan></text>
-    </g>
-    <path
+           id="tspan3"
+           x="-185.36247"
+           y="1398.2965">C216</tspan></text></g><path
        style="fill:#f2712c;fill-opacity:1;stroke:#f2712c;stroke-width:8.72695;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 165.46299,1266.0847 v 153.8306"
-       id="path9" />
-    <rect
-       style="fill:#e7d83d;fill-opacity:1;stroke-width:6.68961;stroke-linejoin:round"
-       id="rect10"
-       width="23.941135"
-       height="141.42136"
-       x="196.96651"
-       y="1272.2893"
-       ry="10.60664"
-       rx="11.970568" />
-    <g
-       id="g12"
-       transform="translate(421.82646,-1.4444366)">
-      <text
-         xml:space="preserve"
-         style="font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
-         x="-185.36247"
-         y="1336.4319"
-         id="text11"><tspan
-           sodipodi:role="line"
-           id="tspan4">Histoire</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
-         x="-185.36247"
-         y="1398.2965"
-         id="text12"><tspan
-           sodipodi:role="line"
-           id="tspan5">E101</tspan></text>
-    </g>
-    <text
+       d="m 158.23449,1651.3394 v 153.8307"
+       id="path9-3" /><text
        xml:space="preserve"
        style="font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';writing-mode:lr-tb;direction:ltr;fill:#f7e7de;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round"
-       x="186.23859"
-       y="1215.988"
-       id="text13"
+       x="179.01006"
+       y="1601.2429"
+       id="text13-1"
        inkscape:export-filename="text1.png"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96"><tspan
          sodipodi:role="line"
-         id="tspan13"
-         x="186.23859"
-         y="1215.988">Cours suivant</tspan></text>
-  </g>
-</svg>
+         id="tspan13-7"
+         x="179.01006"
+         y="1601.2429">Cours suivant</tspan></text><rect
+       style="display:inline;fill:#e7d83d;fill-opacity:1;stroke-width:6.68961;stroke-linejoin:round"
+       id="rect47"
+       width="23.941135"
+       height="141.42136"
+       x="189.73795"
+       y="1657.5443"
+       ry="10.60664"
+       rx="11.970568" /><g
+       id="g48"
+       transform="translate(414.59786,383.81044)"
+       style="display:inline"><text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round"
+         x="-185.36247"
+         y="1336.4319"
+         id="text47"><tspan
+           sodipodi:role="line"
+           id="tspan47"
+           x="-185.36247"
+           y="1336.4319">Histoire</tspan></text><text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:62.1131px;font-family:Avenir;-inkscape-font-specification:'Avenir, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#f2712c;fill-opacity:1;stroke-width:24.4422;stroke-linejoin:round"
+         x="-185.36247"
+         y="1398.2965"
+         id="text48"><tspan
+           sodipodi:role="line"
+           id="tspan48"
+           x="-185.36247"
+           y="1398.2965">E101</tspan></text></g></g></svg>
