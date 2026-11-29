@@ -44,8 +44,10 @@ jobs:
       git config user.name "github-actions[bot]"
       git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       git fetch origin main
-      git rebase origin/main
+      git reset --hard origin/main
       cp "$SOURCE" visuel.svg
       git add visuel.svg
+      git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
+      git push origin main
       git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
       git push origin main
