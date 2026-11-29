@@ -18,7 +18,7 @@ jobs:
       - name: Recuperer le depot
         uses: actions/checkout@v4
 
-      - name: Choisir le fichier selon le jour et l heure UTC
+      - name: Mettre a jour visuel.svg
         run: |
           JOUR_UTC=$(date -u +%u)
           HEURE_UTC=$(date -u +%H%M)
@@ -36,16 +36,14 @@ jobs:
             SOURCE="lundi-9-15.svg"
           fi
 
-          echo "Copie de $SOURCE vers visuel.svg"
-          cp "$SOURCE" visuel.svg
-
-      - name: Publier la mise a jour
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --hard origin/main
+
+          echo "Copie de $SOURCE vers visuel.svg"
           cp "$SOURCE" visuel.svg
+
           git add visuel.svg
           git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
           git push origin main
