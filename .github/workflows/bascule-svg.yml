@@ -27,16 +27,14 @@ jobs:
           JOUR_UTC=$(date -u +%u)
           HEURE_UTC=$(date -u +%H%M)
 
-          # Vendredi a partir de 16h55 UTC (17h55 Paris), tout le samedi (6), tout le dimanche (7),
-          # ou lundi avant 07h10 UTC (08h10 Paris) -> vendredi-18.svg
-          if { [ "$JOUR_UTC" -eq "5" ] && [ "$HEURE_UTC" -ge "1655" ]; } || \
-             [ "$JOUR_UTC" -eq "6" ] || \
-             [ "$JOUR_UTC" -eq "7" ] || \
-             { [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -lt "0710" ]; }; then
+          if { [ "$JOUR_UTC" = "5" ] && [ "$HEURE_UTC" -ge "1655" ]; } || \
+             [ "$JOUR_UTC" = "6" ] || \
+             [ "$JOUR_UTC" = "7" ] || \
+             { [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -lt "0710" ]; }; then
             SOURCE="vendredi-18.svg"
-          elif [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -ge "0710" ] && [ "$HEURE_UTC" -lt "0805" ]; then
+          elif [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -ge "0710" ] && [ "$HEURE_UTC" -lt "0805" ]; then
             SOURCE="lundi-8-15.svg"
-          elif [ "$JOUR_UTC" -eq "1" ] && [ "$HEURE_UTC" -ge "0805" ] && [ "$HEURE_UTC" -lt "0814" ]; then
+          elif [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -ge "0805" ] && [ "$HEURE_UTC" -lt "0814" ]; then
             SOURCE="lundi-9-10.svg"
           else
             SOURCE="lundi-9-15.svg"
@@ -49,6 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add visuel.svg
-          git commit -m "Mise a jour automatique visuel.svg" || echo "Aucun changement"
-          git push
+          git commit -m "Bascule vers $SOURCE" || echo "Aucun changement"
+          git push origin main
