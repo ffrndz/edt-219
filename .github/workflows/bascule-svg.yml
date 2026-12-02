@@ -2,10 +2,18 @@ name: Bascule EDT semaine
 
 on:
   schedule:
-    - cron: "0 17 * * 5"
+    # Lundi (jour 1) : 08h15, 09h10, 09h15 -> en UTC+1 : 07h15, 08h10, 08h15
     - cron: "15 7 * * 1"
     - cron: "10 8 * * 1"
     - cron: "15 8 * * 1"
+    # Mercredi (jour 3) : 12h10 -> en UTC+1 : 11h10
+    - cron: "10 11 * * 3"
+    # Jeudi (jour 4) : 08h15, 10h05, 11h20 -> en UTC+1 : 07h15, 09h05, 10h20
+    - cron: "15 7 * * 4"
+    - cron: "5 9 * * 4"
+    - cron: "20 10 * * 4"
+    # Vendredi (jour 5) : 18h00 -> en UTC+1 : 17h00
+    - cron: "0 17 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -20,20 +28,47 @@ jobs:
 
       - name: Mettre a jour visuel.svg
         run: |
-          JOUR_UTC=$(date -u +%u)
-          HEURE_UTC=$(date -u +%H%M)
+          # Heure locale Europe/Paris pour coller aux horaires des fichiers
+          JOUR=$(TZ="Europe/Paris" date +%u)
+          HEURE=$(TZ="Europe/Paris" date +%H%M)
+          SEM_NUM=$(TZ="Europe/Paris" date +%V)
+          # Retire le zero initial pour eviter l'interpretation octale en bash
+          SEM_VAL=$((10#$SEM_NUM))
 
-          if { [ "$JOUR_UTC" = "5" ] && [ "$HEURE_UTC" -ge "1655" ]; } || \
-             [ "$JOUR_UTC" = "6" ] || \
-             [ "$JOUR_UTC" = "7" ] || \
-             { [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -lt "0710" ]; }; then
-            SOURCE="vendredi-18.svg"
-          elif [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -ge "0710" ] && [ "$HEURE_UTC" -lt "0805" ]; then
-            SOURCE="lundi-8-15.svg"
-          elif [ "$JOUR_UTC" = "1" ] && [ "$HEURE_UTC" -ge "0805" ] && [ "$HEURE_UTC" -lt "0814" ]; then
-            SOURCE="lundi-9-10.svg"
+          if [ $((SEM_VAL % 2)) -eq 1 ]; then
+            PARITE="i"
           else
-            SOURCE="lundi-9-15.svg"
+            PARITE="p"
+          fi
+
+          # Choix du fichier selon le jour, l'heure de debut et la semaine (i / p)
+          if [ "$JOUR" = "1" ]; then
+            if [ "$HEURE" -lt "0910" ]; then
+              SOURCE="lundi-8-15.svg"
+            elif [ "$HEURE" -lt "0915" ]; then
+              SOURCE="lundi-9-10.svg"
+            else
+              SOURCE="lundi-9-15.svg"
+            fi
+          elif [ "$JOUR" = "3" ]; then
+            if [ "$PARITE" = "i" ]; then
+              SOURCE="mercredi-12-10-i.svg"
+            else
+              SOURCE="mercredi-12-10-p.svg"
+            fi
+          elif [ "$JOUR" = "4" ]; then
+            if [ "$HEURE" -lt "1005" ]; then
+              SOURCE="jeudi-8-15-i.svg"
+            elif [ "$HEURE" -lt "1120" ]; then
+              SOURCE="jeudi-10-05-i.svg"
+            else
+              SOURCE="jeudi-11-20.svg"
+            fi
+          elif [ "$JOUR" = "5" ]; then
+            SOURCE="vendredi-18.svg"
+          else
+            # Week-end (samedi / dimanche) : garde le visuel du vendredi soir
+            SOURCE="vendredi-18.svg"
           fi
 
           git config user.name "github-actions[bot]"
@@ -41,7 +76,7 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
 
-          echo "Copie de $SOURCE vers visuel.svg"
+          echo "Semaine $SEM_VAL ($PARITE) - Jour $JOUR - Heure $HEURE -> Copie de $SOURCE vers visuel.svg"
           cp "$SOURCE" visuel.svg
 
           git add visuel.svg
